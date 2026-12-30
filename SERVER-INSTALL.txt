@@ -1,0 +1,13 @@
+3xui-Qos v3.4.2-qos.3 — Server install
+
+1) Upload ALL files in this ZIP to the ROOT of https://github.com/hfzjob/3xui-Qos (main).
+   Include the hidden .github directory. Do not keep an extra parent folder.
+2) In Settings > Actions > General, grant Read and write permissions to workflows.
+3) Push to main and wait for the "Release 3X-UI" workflow to finish.
+4) Verify https://github.com/hfzjob/3xui-Qos/releases contains x-ui-linux-amd64.tar.gz.
+5) On a fresh Linux VPS, as root, run:
+
+bash <(curl -4fsSL https://raw.githubusercontent.com/hfzjob/3xui-Qos/main/install.sh)
+
+The installer downloads only the pinned v3.4.2-qos.3 asset from your own repository.
+It refuses a version downgrade (e.g. from 3.13.0 to 3.4.2) unless deliberately overridden.
